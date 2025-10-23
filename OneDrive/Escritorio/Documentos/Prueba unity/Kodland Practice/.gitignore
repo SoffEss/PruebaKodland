@@ -1,0 +1,20 @@
+# Carpetas generadas por Unity que no deben subirse
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+UserSettings/
+
+# Archivos de solución y proyecto de IDEs
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.pdb
+
+# Archivos de Mac OS (si aplica)
+.DS_Store
